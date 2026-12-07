@@ -1,0 +1,100 @@
+[
+  {
+    "title": "The God of Small Things",
+    "author": "Arundhati Roy",
+    "category": "Novels",
+    "condition": "Good",
+    "price": 120,
+    "sold": false,
+    "image": "",
+    "description": "Paperback edition in good reading condition. Spine is intact with light shelf wear and clean pages throughout.",
+    "reviews": [
+      {
+        "name": "Meera S.",
+        "rating": 5,
+        "comment": "Beautiful storytelling and arrived in great condition.",
+        "date": "14 Oct 2026"
+      }
+    ]
+  },
+  {
+    "title": "Wings of Fire",
+    "author": "A. P. J. Abdul Kalam",
+    "category": "Novels",
+    "condition": "Like new",
+    "price": 99,
+    "sold": false,
+    "image": "",
+    "description": "Autobiography of Dr. A. P. J. Abdul Kalam. Crisp, unmarked pages with almost no signs of previous use.",
+    "reviews": []
+  },
+  {
+    "title": "Business Statistics",
+    "author": "S. P. Gupta",
+    "category": "BCom",
+    "condition": "Good",
+    "price": 130,
+    "sold": false,
+    "image": "",
+    "description": "Comprehensive BCom textbook covering probability, index numbers, and correlation. Minimal pencil underlines on a few formula pages.",
+    "reviews": []
+  },
+  {
+    "title": "Financial Accounting",
+    "author": "T. S. Grewal",
+    "category": "BCom",
+    "condition": "Good",
+    "price": 150,
+    "sold": true,
+    "image": "",
+    "description": "Standard university reference for first-year BCom accounting principles and solved illustrations.",
+    "reviews": []
+  },
+  {
+    "title": "Computer Networks",
+    "author": "Andrew Tanenbaum",
+    "category": "BCA",
+    "condition": "Acceptable",
+    "price": 180,
+    "sold": false,
+    "image": "",
+    "description": "Covers OSI & TCP/IP models, routing algorithms, and network security. Cover shows edge wear, all internal diagrams and text are clear.",
+    "reviews": [
+      {
+        "name": "Arjun V.",
+        "rating": 4,
+        "comment": "Great value for BCA semester exams. Everything is readable.",
+        "date": "02 Nov 2026"
+      }
+    ]
+  },
+  {
+    "title": "Software Engineering",
+    "author": "Roger Pressman",
+    "category": "BCA",
+    "condition": "Good",
+    "price": 220,
+    "sold": false,
+    "image": "",
+    "description": "Covers SDLC models, agile methodology, software testing, and project management metrics.",
+    "reviews": []
+  },
+  {
+    "title": "Database System Concepts",
+    "author": "Silberschatz",
+    "category": "BCA",
+    "condition": "Like new",
+    "price": 350,
+    "sold": false,
+    "image": "",
+    "description": "7th Edition. Minimal pencil markings in chapter 2, otherwise crisp pages and firm spine. Covers SQL, normalization, and transaction management.",
+    "reviews": [
+      {
+        "name": "Rahul K.",
+        "rating": 5,
+        "comment": "Essential textbook for DBMS. Very clear explanations.",
+        "date": "12 Nov 2026"
+      }
+    ]
+  }
+]

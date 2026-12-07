@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gautham Enterprise – Pre-Owned College Books</title>
+<meta name="description" content="Pre-owned college books at fair prices. Browse, read reviews, enquire on WhatsApp, or sell your own books.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="in">
+    <a class="brand" href="#home" data-route="home" data-biz>Gautham Enterprise</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main">
+      <a href="#home" data-route="home">Home</a>
+      <a href="#books" data-route="books">Browse Books</a>
+      <a href="#how" data-route="how">How it Works</a>
+      <a href="#sell" data-route="sell">Sell Books</a>
+      <a href="#join" data-route="join">Join List</a>
+    </nav>
+    <a class="btn wa nav-wa" data-wa href="#">WhatsApp us</a>
+  </div>
+</header>
+
+<main id="app">
+  <!-- VIEW 1: HOME -->
+  <section id="view-home" class="view active">
+    <div class="hero">
+      <div class="in">
+        <div class="copy reveal">
+          <h1>Good books deserve a second reader.</h1>
+          <p data-tagline>Pre-owned college books, priced fairly and passed on.</p>
+          <div class="row">
+            <a class="btn" href="#books" data-route="books">Browse catalog</a>
+            <a class="btn ghost" href="#sell" data-route="sell">Sell your books</a>
+          </div>
+        </div>
+        <div class="shelf" id="shelf" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="in home-highlights">
+      <div class="section-head">
+        <h2>Recently Added</h2>
+        <a href="#books" data-route="books" class="link-arrow">View full catalog &rarr;</a>
+      </div>
+      <div class="grid" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: CATALOG / BOOKS -->
+  <section id="view-books" class="view">
+    <div class="in">
+      <div class="page-header">
+        <div>
+          <h2>Available Books</h2>
+          <p class="muted">Click any book to view its full description, condition details, and student reviews.</p>
+        </div>
+        <div class="stats">
+          <div><b id="nAvail">0</b><span>available</span></div>
+          <div><b id="nSold">0</b><span>sold</span></div>
+        </div>
+      </div>
+
+      <div class="bar">
+        <input type="search" id="q" placeholder="Search by title or author..." aria-label="Search books">
+        <select id="sort" aria-label="Sort books">
+          <option value="new">Newest first</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="rating">Highest rated</option>
+        </select>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>No books match your search. Try a different word or category.</p>
+    </div>
+  </section>
+
+  <!-- VIEW 3: BOOK DETAILS & REVIEWS -->
+  <section id="view-detail" class="view">
+    <div class="in">
+      <a href="#books" data-route="books" class="back-link">&larr; Back to all books</a>
+      <div id="detailContainer"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 4: HOW IT WORKS -->
+  <section id="view-how" class="view">
+    <div class="in">
+      <div class="page-header">
+        <div>
+          <h2>How It Works</h2>
+          <p class="muted">A simple, transparent way to buy and pass on academic textbooks.</p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li>
+          <b>Hand over your books</b>
+          <span>Bring us the textbooks or novels you no longer need. We inspect the condition and agree on a fair listing price together.</span>
+        </li>
+        <li>
+          <b>We list and connect buyers</b>
+          <span>Your books go live on this catalog. Interested students enquire directly on WhatsApp and we handle the coordination.</span>
+        </li>
+        <li>
+          <b>You receive your share</b>
+          <span>Once your book sells, you immediately receive <i data-share>50</i>% of the final sale price.</span>
+        </li>
+      </ol>
+      <div class="cta-box">
+        <div>
+          <h3>Ready to clear your bookshelf?</h3>
+          <p class="muted">Zero listing fees. Only pay when your book finds a new reader.</p>
+        </div>
+        <a class="btn" href="#sell" data-route="sell">Start selling</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 5: SELL YOUR BOOKS -->
+  <section id="view-sell" class="view">
+    <div class="in">
+      <div class="split card-panel">
+        <div>
+          <h2>Sell your books with us</h2>
+          <p>Turn last semester's textbooks into cash. You pay nothing to list—when your book sells, you get <b><span data-share>50</span>%</b> of the price.</p>
+          <ul class="checklist">
+            <li>Current university syllabus textbooks (BCA, BCom, BSc, BA)</li>
+            <li>Competitive exam guides and reference material</li>
+            <li>Clean, readable fiction and non-fiction novels</li>
+          </ul>
+        </div>
+        <div class="action-card">
+          <h3>Send book photos on WhatsApp</h3>
+          <p class="muted">Share the cover photo and condition, and we'll reply with an estimated price.</p>
+          <a class="btn wa" data-wa data-msg="Hi, I would like to sell some books." href="#">Message us on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 6: JOIN LIST -->
+  <section id="view-join" class="view">
+    <div class="in">
+      <div class="card-panel narrow">
+        <h2>Request a Book / Join Waitlist</h2>
+        <p class="muted">Tell us what you study and we will message you on WhatsApp the moment matching books arrive.</p>
+        <form id="joinForm" class="form">
+          <input name="who" placeholder="Your full name" required autocomplete="name">
+          <input name="phone" type="tel" placeholder="Your WhatsApp number" required autocomplete="tel">
+          <input name="course" placeholder="Course & Semester (e.g., BCA Sem 3)">
+          <input name="want" placeholder="Specific books you are looking for">
+          <label class="agree">
+            <input type="checkbox" name="agree" required>
+            <span>I agree you may use my number only to message me about available books.</span>
+          </label>
+          <button class="btn" type="submit">Notify me via WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="in">
+    <b data-biz>Gautham Enterprise</b>
+    <span>Books are pre-owned and carefully graded as Like new, Good, or Acceptable. Each listing is a single copy.</span>
+    <span>&copy; <span id="yr"></span> <span data-biz>Gautham Enterprise</span></span>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
